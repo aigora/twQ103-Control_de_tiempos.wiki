@@ -29,4 +29,6 @@ Si elegimos la opción 2 daremos de baja a una persona que queramos, siempre y c
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto5.png)
 
-En tres segundo volverá al menu de inicio
+En tres segundo volverá al menu de inicio.
+
+Si elegimos la opción 3, el programa nos enviará
