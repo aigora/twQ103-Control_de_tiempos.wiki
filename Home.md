@@ -61,3 +61,5 @@ Si elegimos la opción 2, el programa nos mostrará todos los usuarios que esté
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto11.png)
 
 Esperar 10 segundos para volver al menu de Listados.
+
+Si elegimos la opción 4, volveremos al menu inicial.
