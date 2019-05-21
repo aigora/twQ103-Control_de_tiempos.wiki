@@ -31,4 +31,7 @@ Si elegimos la opción 2 daremos de baja a una persona que queramos, siempre y c
 
 En tres segundo volverá al menu de inicio.
 
-Si elegimos la opción 3, el programa nos enviará
+Si elegimos la opción 3, el programa nos permitirá la posibilidad de definir una nueva incidencia indicando el tipo de incidencia, trabajo(T) o personal(P), y la descripción de la incidencia. Por ejemplo P, fumar.
+Por último el usuario marcará si lo desea registrar en el fichero incidencias.txt o no.
+
+![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto7.png)
