@@ -24,3 +24,6 @@ Si elegimos la opcion 1, podremos dar de alta a un nuevo operario en la empresa 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto4.png)
 
 Por último el usuario marcará la si quiere registrar dicha operación o no.
+
+Si elegimos la opción 2 daremos de baja a una persona que queramos, siempre y cuando esté de alta en la empresa en dicho momento, dando un aviso en el caso que ya esté de baja.
+
