@@ -68,3 +68,4 @@ Si elegimos la opción 4, volveremos al menu inicial.
 
 # Diagrama de Control de Tiempos
 
+![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/diagrama.png)
