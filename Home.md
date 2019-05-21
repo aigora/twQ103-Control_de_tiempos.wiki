@@ -13,3 +13,5 @@ Por último el usuario marcará la si quiere registrar dicha operación o no.
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto2.png)
 
+Si está de baja te devolverá al inicio(esperar 3 segundos).
+
