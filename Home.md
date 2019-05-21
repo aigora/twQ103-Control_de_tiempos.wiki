@@ -18,3 +18,8 @@ Si está de baja te devolverá al inicio(esperar 3 segundos).
 2. Si elegimos la opción 2, Gestión de Operarios, el programa nos enviará el siguiente menu:
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto3.png) 
+
+Si elegimos la opcion 1, podremos dar de alta a un nuevo operario en la empresa y se registrará en el fichero Operarios.txt :
+
+![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto4.png)
+
