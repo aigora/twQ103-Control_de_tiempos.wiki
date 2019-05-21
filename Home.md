@@ -39,4 +39,6 @@ Por último el usuario marcará si lo desea registrar en el fichero incidencias.
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto7.png)
 
-4. Si elegimos la opción 4,
+4. Si elegimos la opción 4, el programa nos enviará al siguiente menu:
+
+![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto9.png) 
