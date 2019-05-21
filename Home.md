@@ -63,3 +63,9 @@ Si elegimos la opción 2, el programa nos mostrará todos los usuarios que esté
 Esperar 10 segundos para volver al menu de Listados.
 
 Si elegimos la opción 4, volveremos al menu inicial.
+
+
+
+# Diagrama de Control de Tiempos
+
+![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/DIAGRAMA_CONTROL%20DE%20TIEMPOS.pdf)
