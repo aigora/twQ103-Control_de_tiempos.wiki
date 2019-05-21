@@ -36,3 +36,5 @@ Si elegimos la opción 3, el programa nos permitirá la posibilidad de definir u
 Por último el usuario marcará si lo desea registrar en el fichero incidencias.txt o no.
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/foto7.png)
+
+Si elegimos 
