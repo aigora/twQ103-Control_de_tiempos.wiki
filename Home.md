@@ -8,4 +8,4 @@ Lo primero que tenemos que hacer es elegir una opcion del menu inicio
 
 ![](https://github.com/aigora/twQ103-Control_de_tiempos/blob/master/PRIMERAFOTO.png)
 
-1. Si elegimos la opción 1, Marcas, el programa nos pedirá el código de operario. Posteriormente una presencia o incidencia,si pulsas la presencia(P) te pedirá si es de entrada(E) o de salida(S) y si pulsas la incidencia(I) te pedirá el código de incidencia te pedirá el codigo de incidencia que hace referencia a un tipo de incidencia como Ayuntamiento,médico,etc.(vendrá mejor explicado el altas de incidencias).
+1. Si elegimos la opción 1, Marcas, el programa nos pedirá el código de operario. Posteriormente una presencia o incidencia,si pulsas la presencia(P) te pedirá si es de entrada(E) o de salida(S) y si pulsas la incidencia(I) te pedirá el código de incidencia que hace referencia a un tipo de incidencia como Ayuntamiento,médico,etc.(vendrá mejor explicado el altas de incidencias).
