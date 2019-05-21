@@ -1,4 +1,4 @@
-Bienvenidos a nuestra wiki de Control de Tiempos.
+ Bienvenidos a nuestra wiki de Control de Tiempos.
 ***
 
 
@@ -15,3 +15,4 @@ Por último el usuario marcará la si quiere registrar dicha operación o no.
 
 Si está de baja te devolverá al inicio(esperar 3 segundos).
 
+2. Si elegimos la opción 2, el programa nos enviará a Gestión de Operarios
